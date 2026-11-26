@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design Style Switcher</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-neubrutalism">
+    <header class="site-header">
+        <h1>Design Style Switcher</h1>
+        <nav class="theme-nav">
+            <label>Choose style:</label>
+            <!-- Preview thumbnails -->
+            <div class="theme-thumbs" id="theme-thumbs">
+                <div class="thumb" data-theme="neubrutalism" style="background:#ff3e00;">Neubrutalism</div>
+                <div class="thumb" data-theme="glassmorphism" style="background:rgba(255,255,255,0.6); backdrop-filter:blur(4px);">Glassmorphism</div>
+                <div class="thumb" data-theme="retro-pixel" style="background:#0f0; color:#000; font-family:'Press Start 2P',cursive;">Retro Pixel</div>
+                <div class="thumb" data-theme="minimal" style="background:#f8f8f8; color:#222;">Minimal</div>
+            </div>
+        </nav>
+    </header>
+    <main class="site-main">
+        <section class="hero">
+            <h2>Welcome to a single‑page demo</h2>
+            <p>Pick a theme from the thumbnails and watch the whole page transform.</p>
+        </section>
+        <section class="content">
+            <h3>Why this matters</h3>
+            <p>In a web‑design lab you often need to show the same content in multiple visual languages. This demo lets you switch instantly without re‑loading.</p>
+        </section>
+        <!-- Additional content sections -->
+        <section class="gallery">
+            <h3>Image Gallery</h3>
+            <div class="grid">
+                <img src="https://picsum.photos/seed/1/200/150" alt="Sample 1" />
+                <img src="https://picsum.photos/seed/2/200/150" alt="Sample 2" />
+                <img src="https://picsum.photos/seed/3/200/150" alt="Sample 3" />
+                <img src="https://picsum.photos/seed/4/200/150" alt="Sample 4" />
+            </div>
+        </section>
+        <section class="cards">
+            <h3>Info Cards</h3>
+            <div class="card">
+                <h4>Card One</h4>
+                <p>Brief description of a feature.</p>
+            </div>
+            <div class="card">
+                <h4>Card Two</h4>
+                <p>Another quick note.</p>
+            </div>
+        </section>
+        <section class="contact">
+            <h3>Contact Form</h3>
+            <form id="contact-form">
+                <label>Name: <input type="text" name="name" required /></label>
+                <label>Email: <input type="email" name="email" required /></label>
+                <label>Message:<br/><textarea name="msg" rows="3" required></textarea></label>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>© 2026 Design Lab Demo – built with HTML, CSS &amp; vanilla JavaScript.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

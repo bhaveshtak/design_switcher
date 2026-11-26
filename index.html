@@ -3,43 +3,54 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Design Style Switcher</title>
+    <meta name="description" content="A professional design‑style switcher demo showcasing four CSS themes with smooth transitions, responsive layout, and interactive components.">
+    <title>Design Style Switcher – Professional Demo</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <!-- Favicon (simple data‑URL) -->
+    <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABFklEQVRYR+2XMQrCMBBFzxHRBwV0U1JA84DbQgawPoS6ENcKynx+NkRJJh8Wk3h8ySMEUXihrEOD/6spPNMtZIvBJ9VERrM8Y4XdRirC3yXWu8qsVvxLPexOUzuD4ga9LsBrrc8d1UYx7OQG9peHehQPFAxDCEUQtXBrnAKknYVBCAU5GHVr98C4P2r8FqYbkKxxxCMqRo5K2qUyclG1KxuB5JVMk5RGRPv3eB1Q5cEaTmnkFO4geFH4DVfxe8tcM0SV9Z3KqsLaxNLdoPIvkK7X3cGcA3Un8v0/2y+BNAZ/PRdzGznKwAAAABJRU5ErkJggg==" />
 </head>
 <body class="theme-neubrutalism">
-    <header class="site-header">
+    <header class="site-header" id="header">
         <h1>Design Style Switcher</h1>
         <nav class="theme-nav">
             <label>Choose style:</label>
-            <!-- Preview thumbnails -->
             <div class="theme-thumbs" id="theme-thumbs">
-                <div class="thumb" data-theme="neubrutalism" style="background:#ff3e00;">Neubrutalism</div>
-                <div class="thumb" data-theme="glassmorphism" style="background:rgba(255,255,255,0.6); backdrop-filter:blur(4px);">Glassmorphism</div>
-                <div class="thumb" data-theme="retro-pixel" style="background:#0f0; color:#000; font-family:'Press Start 2P',cursive;">Retro Pixel</div>
-                <div class="thumb" data-theme="minimal" style="background:#f8f8f8; color:#222;">Minimal</div>
+                <div class="thumb" data-theme="neubrutalism" title="Neubrutalism" style="background:#ff3e00;"></div>
+                <div class="thumb" data-theme="glassmorphism" title="Glassmorphism" style="background:rgba(255,255,255,0.6);backdrop-filter:blur(4px);"></div>
+                <div class="thumb" data-theme="retro-pixel" title="Retro Pixel" style="background:#0f0;color:#000;font-family:'Press Start 2P',cursive;"></div>
+                <div class="thumb" data-theme="minimal" title="Minimal" style="background:#f8f8f8;color:#222;"></div>
             </div>
+        </nav>
+        <nav class="section-nav">
+            <a href="#hero">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#cards">Cards</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
     <main class="site-main">
-        <section class="hero">
-            <h2>Welcome to a single‑page demo</h2>
-            <p>Pick a theme from the thumbnails and watch the whole page transform.</p>
+        <section class="hero" id="hero">
+            <h2>Welcome to a professional single‑page demo</h2>
+            <p>Select a theme from the colour tiles above and watch the page transform with a smooth fade.</p>
         </section>
         <section class="content">
             <h3>Why this matters</h3>
-            <p>In a web‑design lab you often need to show the same content in multiple visual languages. This demo lets you switch instantly without re‑loading.</p>
+            <p>In a web‑design lab you often need to showcase the same content in multiple visual languages. This demo lets you toggle instantly without re‑loading, while keeping a clean, responsive layout.</p>
         </section>
-        <!-- Additional content sections -->
-        <section class="gallery">
+        <!-- Gallery -->
+        <section class="gallery" id="gallery">
             <h3>Image Gallery</h3>
             <div class="grid">
-                <img src="https://picsum.photos/seed/1/200/150" alt="Sample 1" />
-                <img src="https://picsum.photos/seed/2/200/150" alt="Sample 2" />
-                <img src="https://picsum.photos/seed/3/200/150" alt="Sample 3" />
-                <img src="https://picsum.photos/seed/4/200/150" alt="Sample 4" />
+                <img src="https://picsum.photos/seed/1/300/200" alt="Sample 1" loading="lazy" />
+                <img src="https://picsum.photos/seed/2/300/200" alt="Sample 2" loading="lazy" />
+                <img src="https://picsum.photos/seed/3/300/200" alt="Sample 3" loading="lazy" />
+                <img src="https://picsum.photos/seed/4/300/200" alt="Sample 4" loading="lazy" />
             </div>
         </section>
-        <section class="cards">
+        <!-- Cards -->
+        <section class="cards" id="cards">
             <h3>Info Cards</h3>
             <div class="card">
                 <h4>Card One</h4>
@@ -50,7 +61,8 @@
                 <p>Another quick note.</p>
             </div>
         </section>
-        <section class="contact">
+        <!-- Contact Form -->
+        <section class="contact" id="contact">
             <h3>Contact Form</h3>
             <form id="contact-form">
                 <label>Name: <input type="text" name="name" required /></label>
